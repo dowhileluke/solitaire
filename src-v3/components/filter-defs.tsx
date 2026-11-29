@@ -96,18 +96,28 @@ export function FilterDefs() {
                 </filter>
                 <filter id="mono-orange" colorInterpolationFilters="sRGB">
                     <feColorMatrix type="saturate" values="0" />
-                    <feComponentTransfer>
+                    {/* <feComponentTransfer>
                         <feFuncR type="table" tableValues="0.98 1" />
                         <feFuncG type="table" tableValues="0.5 1" />
                         <feFuncB type="table" tableValues="0.447 1" />
+                    </feComponentTransfer> */}
+                    <feComponentTransfer>
+                        <feFuncR type="table" tableValues="0.98 0.98 1" />
+                        <feFuncG type="table" tableValues="0.5 0.666 1" />
+                        <feFuncB type="table" tableValues="0.447 0.63 1" />
                     </feComponentTransfer>
                 </filter>
                 <filter id="mono-yellow" colorInterpolationFilters="sRGB">
                     <feColorMatrix type="saturate" values="0" />
-                    <feComponentTransfer>
+                    {/* <feComponentTransfer>
                         <feFuncR type="table" tableValues="0.855 1" />
                         <feFuncG type="table" tableValues="0.647 1" />
                         <feFuncB type="table" tableValues="0.1255 1" />
+                    </feComponentTransfer> */}
+                    <feComponentTransfer>
+                        <feFuncR type="table" tableValues="0.855 0.903 1" />
+                        <feFuncG type="table" tableValues="0.647 0.764 1" />
+                        <feFuncB type="table" tableValues="0.1255 0.414 1" />
                     </feComponentTransfer>
                 </filter>
                 <filter id="mono-green" colorInterpolationFilters="sRGB">
